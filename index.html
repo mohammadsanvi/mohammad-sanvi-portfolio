@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f3ea" />
+    <title>Mohammad Sanvi | MERN Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mohammad Sanvi — a junior MERN stack developer focused on the frontend, building seamless and engaging digital experiences."
+    />
+    <meta name="author" content="Mohammad Sanvi" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohammad Sanvi | MERN Stack Developer" />
+    <meta
+      property="og:description"
+      content="Junior MERN stack developer, focused on the frontend. I build seamless and engaging digital experiences."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohammad Sanvi | MERN Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Junior MERN stack developer, focused on the frontend. I build seamless and engaging digital experiences."
+    />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('sanvi-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'dark' || stored === 'light' ? stored : prefersDark ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mohammad Sanvi",
+        "jobTitle": "Junior MERN Stack Developer",
+        "email": "mailto:mohammadsanvi.dev@gmail.com",
+        "telephone": "+8801747021220",
+        "knowsAbout": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "React",
+          "Tailwind CSS",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Firebase",
+          "Git",
+          "npm"
+        ],
+        "sameAs": [
+          "https://github.com/mohammadsanvi",
+          "https://linkedin.com/in/mohammadsanvi0",
+          "https://facebook.com/mohammadsanvi0"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: sans-serif">
+        This portfolio needs JavaScript enabled. You can reach Mohammad Sanvi at
+        mohammadsanvi.dev@gmail.com.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
